@@ -132,6 +132,7 @@ Share the progress in the data structure
 | [0115-distinct-subsequences](https://github.com/codewithnikunj/DSA-/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/codewithnikunj/DSA-/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/codewithnikunj/DSA-/tree/master/0151-reverse-words-in-a-string) |
+| [0171-excel-sheet-column-number](https://github.com/codewithnikunj/DSA-/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/codewithnikunj/DSA-/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/codewithnikunj/DSA-/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/codewithnikunj/DSA-/tree/master/0344-reverse-string) |
@@ -163,6 +164,7 @@ Share the progress in the data structure
 | [0050-powx-n](https://github.com/codewithnikunj/DSA-/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/codewithnikunj/DSA-/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/codewithnikunj/DSA-/tree/master/0069-sqrtx) |
+| [0171-excel-sheet-column-number](https://github.com/codewithnikunj/DSA-/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/codewithnikunj/DSA-/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/codewithnikunj/DSA-/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/codewithnikunj/DSA-/tree/master/0367-valid-perfect-square) |
