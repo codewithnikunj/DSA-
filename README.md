@@ -101,6 +101,7 @@ Share the progress in the data structure
 | [2295-replace-elements-in-an-array](https://github.com/codewithnikunj/DSA-/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/codewithnikunj/DSA-/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/codewithnikunj/DSA-/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/codewithnikunj/DSA-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -118,6 +119,7 @@ Share the progress in the data structure
 | [1838-frequency-of-the-most-frequent-element](https://github.com/codewithnikunj/DSA-/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/codewithnikunj/DSA-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/codewithnikunj/DSA-/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/codewithnikunj/DSA-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -151,6 +153,7 @@ Share the progress in the data structure
 | [2243-calculate-digit-sum-of-a-string](https://github.com/codewithnikunj/DSA-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/codewithnikunj/DSA-/tree/master/2409-count-days-spent-together) |
 | [3498-reverse-degree-of-a-string](https://github.com/codewithnikunj/DSA-/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/codewithnikunj/DSA-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/codewithnikunj/DSA-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
@@ -313,6 +316,7 @@ Share the progress in the data structure
 | [0451-sort-characters-by-frequency](https://github.com/codewithnikunj/DSA-/tree/master/0451-sort-characters-by-frequency) |
 | [0992-subarrays-with-k-different-integers](https://github.com/codewithnikunj/DSA-/tree/master/0992-subarrays-with-k-different-integers) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/codewithnikunj/DSA-/tree/master/1221-split-a-string-in-balanced-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/codewithnikunj/DSA-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -364,6 +368,7 @@ Share the progress in the data structure
 | [1221-split-a-string-in-balanced-strings](https://github.com/codewithnikunj/DSA-/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/codewithnikunj/DSA-/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/codewithnikunj/DSA-/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/codewithnikunj/DSA-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/codewithnikunj/DSA-/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Prefix Sum
 |  |
