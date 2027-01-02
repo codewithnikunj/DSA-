@@ -223,6 +223,7 @@ Share the progress in the data structure
 | [0162-find-peak-element](https://github.com/codewithnikunj/DSA-/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/codewithnikunj/DSA-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/codewithnikunj/DSA-/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/codewithnikunj/DSA-/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/codewithnikunj/DSA-/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/codewithnikunj/DSA-/tree/master/0367-valid-perfect-square) |
 | [0540-single-element-in-a-sorted-array](https://github.com/codewithnikunj/DSA-/tree/master/0540-single-element-in-a-sorted-array) |
@@ -445,4 +446,8 @@ Share the progress in the data structure
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/codewithnikunj/DSA-/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/codewithnikunj/DSA-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
